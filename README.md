@@ -18,7 +18,7 @@ An interactive Power BI project benchmarking **Transcorp Power** against selecte
 
 *Executive benchmark comparing Transcorp Power with selected Nigerian generation peers across availability, capacity and operational performance.*
 
-👉 **[Open the Interactive Power BI Dashboard]([PASTE-YOUR-POWER-BI-PUBLIC-LINK-HERE](https://app.powerbi.com/view?r=eyJrIjoiNzg5ZjI5MDYtNDlhMS00ZWQ1LWIyZDgtNTkxNjcwMDllMGVjIiwidCI6ImE4ZmVlMjljLTNmNDktNDdmZC1iOTRiLWM3MzEwNjdhMTkwNiJ9))**
+👉 **[Open the Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzg5ZjI5MDYtNDlhMS00ZWQ1LWIyZDgtNTkxNjcwMDllMGVjIiwidCI6ImE4ZmVlMjljLTNmNDktNDdmZC1iOTRiLWM3MzEwNjdhMTkwNiJ9)**
 
 ---
 
