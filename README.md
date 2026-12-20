@@ -140,3 +140,11 @@ Further reliability analysis would require unit-level information such as forced
 Business & Data Analyst | Power & Energy Analytics
 
 Power BI • SQL • Excel • DAX • Power Query • Business Analysis
+
+---
+
+## Intellectual Property & Commercial Licensing
+
+© 2026 Ndubuisi Anozie. All rights reserved in original materials authored and owned by Ndubuisi Anozie. Third-party and contributor rights, existing licences and applicable law remain unaffected.
+
+For authorised reuse or commercial licensing, contact the repository owner. See [LICENSE.md](LICENSE.md).
